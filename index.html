@@ -93,47 +93,61 @@
     <!-- ══════════════════════════════════════════════════════ ENGLISH -->
     <div id="content-en" class="content active">
 
-        <div class="badge"><strong>Last updated:</strong> March 2026</div>
+        <div class="badge"><strong>Last updated:</strong> December 2026</div>
 
         <p>CamVerse ("the App") is a multi-camera director tool for content creators. This policy explains what data the App accesses, how it is used, and what it never does.</p>
 
         <h2>1. Data We Collect</h2>
-        <p>CamVerse does <strong>not collect, transmit, or store any personal data on external servers.</strong> Everything stays on your device.</p>
+        <p>CamVerse does <strong>not collect, transmit, or store any personal data on external servers.</strong> Everything stays on your device, except what you choose to live stream or share yourself.</p>
 
         <h2>2. Permissions and Why We Need Them</h2>
         <ul>
-            <li><strong>Camera</strong> — to capture video from your phone's front and back camera.</li>
-            <li><strong>Microphone</strong> — to record audio alongside video.</li>
-            <li><strong>Bluetooth &amp; Location</strong> — required by Android to discover and connect to Meta Ray-Ban glasses over Bluetooth.</li>
-            <li><strong>Internet</strong> — to send your live stream directly to Twitch, YouTube, or Facebook via RTMP. No data passes through CamVerse servers.</li>
-            <li><strong>Storage / Media</strong> — to save recorded videos to your device's gallery.</li>
+            <li><strong>Camera</strong> — to capture video and photos from your phone's front and back camera. The camera on Meta glasses has its own permission, which you grant in the Meta AI app (see section 3).</li>
+            <li><strong>Microphone</strong> — to record your phone's audio alongside video.</li>
+            <li><strong>Bluetooth &amp; Location</strong> — required by Android to discover and connect to Meta Ray-Ban glasses over Bluetooth. CamVerse does not read, save, or track your position.</li>
+            <li><strong>Internet &amp; local network</strong> — to send your live stream directly to Twitch, YouTube, or TikTok via RTMP, and to receive video from another phone or camera on your local network. No data passes through CamVerse servers.</li>
+            <li><strong>Storage / Media</strong> — to save recorded videos and photos to your device's gallery.</li>
         </ul>
 
-        <h2>3. Stream Keys</h2>
-        <p>When you enter a stream key for Twitch, YouTube, or Facebook, it is saved <strong>only in your device's local storage</strong> (Android SharedPreferences). It is never uploaded to any server and never shared with anyone.</p>
+        <h2>3. Video From Meta Glasses</h2>
+        <p>If you connect Meta Ray-Ban glasses, CamVerse receives live video from their camera. This happens only after you connect the glasses yourself and allow camera access in the Meta AI app.</p>
+        <ul>
+            <li>The video is processed <strong>on your phone, in real time</strong>, to show the preview.</li>
+            <li>It is saved only when you record or take a photo, and it leaves your phone only when you start a live stream.</li>
+            <li>CamVerse does not use it for facial recognition, to identify people, or to train AI models.</li>
+            <li>You can withdraw camera access at any time in the Meta AI app.</li>
+        </ul>
+        <p>The camera may also capture people around you. Please read the rules on recording other people in our <a href="https://hanetroberto-code.github.io/camverse/terms.html" target="_blank">Terms of Service</a>.</p>
 
-        <h2>4. Live Streaming</h2>
-        <p>When you start a live stream, your video and audio are sent <strong>directly from your device to the streaming platform</strong> (Twitch, YouTube, or Facebook) using their official RTMP endpoints. CamVerse does not relay, intercept, or store your stream content.</p>
+        <h2>4. Stream Keys</h2>
+        <p>When you enter a stream key for Twitch, YouTube, or TikTok, it is saved <strong>only in your device's local storage</strong> (Android SharedPreferences). It is sent only to that platform when you go live, and never shared with anyone else.</p>
 
-        <h2>5. Third-Party Services</h2>
+        <h2>5. Live Streaming</h2>
+        <p>When you start a live stream, your video and audio are sent <strong>directly from your device to the streaming platform</strong> (Twitch, YouTube, or TikTok) using their official RTMP endpoints. CamVerse does not relay, intercept, or store your stream content.</p>
+
+        <h2>6. Third-Party Services</h2>
         <p>If you stream live, your data is processed by the platform you choose. Please review their respective privacy policies:</p>
         <ul>
             <li>Twitch: <a href="https://www.twitch.tv/p/legal/privacy-policy/" target="_blank">twitch.tv/p/legal/privacy-policy</a></li>
             <li>YouTube: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
-            <li>Facebook: <a href="https://www.facebook.com/privacy/policy/" target="_blank">facebook.com/privacy/policy</a></li>
+            <li>TikTok: <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank">tiktok.com/legal/privacy-policy</a></li>
         </ul>
-        <p>If you use Meta Ray-Ban glasses, Meta's Wearables SDK is used to establish the connection. Meta's privacy policy applies to that interaction.</p>
+        <p>If you use Meta Ray-Ban glasses, Meta's Wearables SDK is used to establish the connection. <a href="https://www.meta.com/legal/privacy-policy/" target="_blank">Meta's privacy policy</a> applies to that interaction. The App also uses Google Play to check for updates; Google's privacy policy applies to that service.</p>
 
-        <h2>6. Analytics &amp; Crash Reporting</h2>
+        <h2>7. Analytics &amp; Crash Reporting</h2>
         <p>CamVerse does <strong>not use any third-party analytics or advertising SDKs</strong>. There are no trackers, no ads, no crash reporting services that transmit data externally.</p>
+        <p>If you need help, you can create a debug report from the Tools menu. It contains your phone model, Android version, App version, and recent technical events. It is sent <strong>only if you choose to share it</strong>, and it is used only to solve your problem.</p>
 
-        <h2>7. Children's Privacy</h2>
+        <h2>8. Keeping and Deleting Your Data</h2>
+        <p>Your recordings and photos stay in your gallery until you delete them. Uninstalling the App removes its settings and saved stream keys, but not the videos and photos in your gallery. If you have sent us a debug report, email us and we will delete it.</p>
+
+        <h2>9. Children's Privacy</h2>
         <p>CamVerse is not directed at children under 13. We do not knowingly collect information from children.</p>
 
-        <h2>8. Changes to This Policy</h2>
+        <h2>10. Changes to This Policy</h2>
         <p>If we update this policy, the new version will be published at this URL with an updated date. Continued use of the App after changes constitutes acceptance.</p>
 
-        <h2>9. Contact</h2>
+        <h2>11. Contact</h2>
         <p>Questions? <a href="#" class="contact-link">Send us an email</a></p>
 
     </div>
@@ -141,47 +155,61 @@
     <!-- ══════════════════════════════════════════════════════ ITALIANO -->
     <div id="content-it" class="content">
 
-        <div class="badge"><strong>Ultimo aggiornamento:</strong> Marzo 2026</div>
+        <div class="badge"><strong>Ultimo aggiornamento:</strong> Dicembre 2026</div>
 
         <p>CamVerse ("l'App") è uno strumento di regia multi-camera per content creator. Questa policy spiega a quali dati l'App accede, come vengono utilizzati e cosa non fa mai.</p>
 
         <h2>1. Dati Raccolti</h2>
-        <p>CamVerse <strong>non raccoglie, trasmette né archivia dati personali su server esterni.</strong> Tutto rimane sul tuo dispositivo.</p>
+        <p>CamVerse <strong>non raccoglie, trasmette né archivia dati personali su server esterni.</strong> Tutto rimane sul tuo dispositivo, tranne ciò che scegli tu di trasmettere in diretta o condividere.</p>
 
         <h2>2. Permessi e Perché Sono Necessari</h2>
         <ul>
-            <li><strong>Fotocamera</strong> — per acquisire video dalla fotocamera frontale e posteriore del telefono.</li>
-            <li><strong>Microfono</strong> — per registrare l'audio insieme al video.</li>
-            <li><strong>Bluetooth e Posizione</strong> — richiesti da Android per individuare e connettere gli occhiali Meta Ray-Ban tramite Bluetooth.</li>
-            <li><strong>Internet</strong> — per inviare lo stream live direttamente a Twitch, YouTube o Facebook via RTMP. Nessun dato passa attraverso i server di CamVerse.</li>
-            <li><strong>Archiviazione / Media</strong> — per salvare i video registrati nella galleria del dispositivo.</li>
+            <li><strong>Fotocamera</strong> — per acquisire video e foto dalla fotocamera frontale e posteriore del telefono. La fotocamera degli occhiali Meta ha un permesso a parte, che concedi nell'app Meta AI (vedi sezione 3).</li>
+            <li><strong>Microfono</strong> — per registrare l'audio dal telefono insieme al video.</li>
+            <li><strong>Bluetooth e Posizione</strong> — richiesti da Android per individuare e connettere gli occhiali Meta Ray-Ban tramite Bluetooth. CamVerse non legge, non salva e non traccia la tua posizione.</li>
+            <li><strong>Internet e rete locale</strong> — per inviare lo stream live direttamente a Twitch, YouTube o TikTok via RTMP e per ricevere il video da un altro telefono o fotocamera nella tua rete locale. Nessun dato passa attraverso i server di CamVerse.</li>
+            <li><strong>Archiviazione / Media</strong> — per salvare i video registrati e le foto nella galleria del dispositivo.</li>
         </ul>
 
-        <h2>3. Stream Key</h2>
-        <p>Quando inserisci una stream key per Twitch, YouTube o Facebook, viene salvata <strong>solo nella memoria locale del tuo dispositivo</strong> (Android SharedPreferences). Non viene mai caricata su alcun server né condivisa con nessuno.</p>
+        <h2>3. Video dagli Occhiali Meta</h2>
+        <p>Se colleghi gli occhiali Meta Ray-Ban, CamVerse riceve il video in tempo reale dalla loro fotocamera. Succede solo dopo che hai collegato tu gli occhiali e hai autorizzato l'accesso alla fotocamera nell'app Meta AI.</p>
+        <ul>
+            <li>Il video viene elaborato <strong>sul tuo telefono, in tempo reale</strong>, per mostrare l'anteprima.</li>
+            <li>Viene salvato solo quando registri o scatti una foto, ed esce dal telefono solo quando avvii una diretta.</li>
+            <li>CamVerse non lo usa per il riconoscimento facciale, per identificare persone o per addestrare modelli di IA.</li>
+            <li>Puoi revocare l'accesso alla fotocamera in qualsiasi momento nell'app Meta AI.</li>
+        </ul>
+        <p>La fotocamera può riprendere anche le persone intorno a te. Leggi le regole sulle riprese di altre persone nei nostri <a href="https://hanetroberto-code.github.io/camverse/terms.html" target="_blank">Termini di Servizio</a> (in inglese).</p>
 
-        <h2>4. Streaming Live</h2>
-        <p>Quando avvii uno stream live, video e audio vengono inviati <strong>direttamente dal tuo dispositivo alla piattaforma di streaming</strong> (Twitch, YouTube o Facebook) tramite i loro endpoint RTMP ufficiali. CamVerse non fa da relay, non intercetta e non archivia il contenuto dello stream.</p>
+        <h2>4. Stream Key</h2>
+        <p>Quando inserisci una stream key per Twitch, YouTube o TikTok, viene salvata <strong>solo nella memoria locale del tuo dispositivo</strong> (Android SharedPreferences). Viene inviata solo a quella piattaforma quando vai in diretta e non è mai condivisa con nessun altro.</p>
 
-        <h2>5. Servizi di Terze Parti</h2>
+        <h2>5. Streaming Live</h2>
+        <p>Quando avvii uno stream live, video e audio vengono inviati <strong>direttamente dal tuo dispositivo alla piattaforma di streaming</strong> (Twitch, YouTube o TikTok) tramite i loro endpoint RTMP ufficiali. CamVerse non fa da relay, non intercetta e non archivia il contenuto dello stream.</p>
+
+        <h2>6. Servizi di Terze Parti</h2>
         <p>Se fai una diretta, i tuoi dati vengono elaborati dalla piattaforma che scegli. Consulta le rispettive privacy policy:</p>
         <ul>
             <li>Twitch: <a href="https://www.twitch.tv/p/legal/privacy-policy/" target="_blank">twitch.tv/p/legal/privacy-policy</a></li>
             <li>YouTube: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
-            <li>Facebook: <a href="https://www.facebook.com/privacy/policy/" target="_blank">facebook.com/privacy/policy</a></li>
+            <li>TikTok: <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank">tiktok.com/legal/privacy-policy</a></li>
         </ul>
-        <p>Se utilizzi gli occhiali Meta Ray-Ban, viene usato il Meta Wearables SDK per stabilire la connessione. In tal caso si applica la privacy policy di Meta.</p>
+        <p>Se utilizzi gli occhiali Meta Ray-Ban, viene usato il Meta Wearables SDK per stabilire la connessione. In tal caso si applica la <a href="https://www.meta.com/legal/privacy-policy/" target="_blank">privacy policy di Meta</a>. L'App usa inoltre Google Play per verificare gli aggiornamenti; a quel servizio si applica la privacy policy di Google.</p>
 
-        <h2>6. Analytics e Report Crash</h2>
+        <h2>7. Analytics e Report Crash</h2>
         <p>CamVerse <strong>non utilizza SDK di analytics o pubblicità di terze parti</strong>. Non ci sono tracker, non ci sono annunci, non ci sono servizi di crash reporting che trasmettono dati all'esterno.</p>
+        <p>Se ti serve aiuto, puoi creare un report di debug dal menu Strumenti. Contiene il modello del telefono, la versione di Android, la versione dell'App e gli eventi tecnici recenti. Viene inviato <strong>solo se scegli tu di condividerlo</strong> e serve solo a risolvere il tuo problema.</p>
 
-        <h2>7. Privacy dei Minori</h2>
+        <h2>8. Conservazione e Cancellazione dei Dati</h2>
+        <p>Video e foto restano nella tua galleria finché non li elimini. Disinstallando l'App vengono rimosse le impostazioni e le stream key salvate, ma non i video e le foto nella galleria. Se ci hai inviato un report di debug, scrivici e lo cancelleremo.</p>
+
+        <h2>9. Privacy dei Minori</h2>
         <p>CamVerse non è destinata a bambini sotto i 13 anni. Non raccogliamo consapevolmente informazioni da minori.</p>
 
-        <h2>8. Modifiche a Questa Policy</h2>
+        <h2>10. Modifiche a Questa Policy</h2>
         <p>Se aggiorniamo questa policy, la nuova versione sarà pubblicata a questo URL con la data aggiornata. L'uso continuato dell'App dopo le modifiche costituisce accettazione.</p>
 
-        <h2>9. Contatti</h2>
+        <h2>11. Contatti</h2>
         <p>Domande? <a href="#" class="contact-link">Scrivici una email</a></p>
 
     </div>
